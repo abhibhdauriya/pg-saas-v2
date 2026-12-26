@@ -1,0 +1,1 @@
+{"name":"pg-saas-app","version":"1.0.0","type":"module","engines":{"node":">=20"},"dependencies":{"@libsql/client":"^0.14.0"}}
